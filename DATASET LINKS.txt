@@ -1,0 +1,7 @@
+DATASET LINKS
+
+Clean Dirty Water Dataset - 
+https://www.kaggle.com/datasets/elvinagammed/clean-dirty-water-dataset
+
+Water Pollution Images Dataset - 
+https://www.kaggle.com/datasets/kabeer2004/water-pollution-images

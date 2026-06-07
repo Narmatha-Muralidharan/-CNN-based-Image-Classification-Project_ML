@@ -1,0 +1,47 @@
+WATER POLLUTION DETECTION PROJECT
+Instructions for Running the Code
+
+1. Open the Kaggle notebook or Jupyter notebook.
+
+2. Install required libraries if needed:
+   - TensorFlow
+   - Keras
+   - NumPy
+   - Matplotlib
+   - Scikit-learn
+
+3. Upload or connect the datasets:
+   - Water Pollution Images Dataset
+   - Clean Dirty Water Dataset
+
+4. Enable GPU acceleration in Kaggle:
+   Settings → Accelerator → GPU
+
+5. Run all notebook cells in sequence.
+
+6. The project will:
+   - Load the dataset
+   - Preprocess images
+   - Apply data augmentation
+   - Train CNN model
+   - Train MobileNetV2 transfer learning model
+   - Evaluate model performance
+   - Generate graphs and outputs
+
+7. Prediction:
+   Upload or select a water image and run the prediction cell.
+
+8. Outputs Generated:
+   - Accuracy graph
+   - Loss graph
+   - Confusion matrix
+   - Classification report
+   - Error analysis
+   - Prediction output images
+
+9. Saved Files:
+   Generated outputs and trained models are saved in:
+   /kaggle/working
+
+10. Important Note:
+   Run cells in order to avoid variable or model loading errors.
